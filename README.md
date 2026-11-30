@@ -2,7 +2,7 @@
 
 ### Developer Profile
 
-GitHub Profile: https://github.com/jagadeeshguptha9546
+GitHub Profile: [https://github.com/varshithnarayan](https://github.com/varshitnarayan)
 
 ### Project Repository
 
