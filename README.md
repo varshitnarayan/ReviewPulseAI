@@ -6,7 +6,7 @@ GitHub Profile: [https://github.com/varshithnarayan](https://github.com/varshitn
 
 ### Project Repository
 
-Repository: https://github.com/jagadeeshguptha9546/ReviewPulseAI/tree/main
+Repository: [https://github.com/varshithnarayan/ReviewPulseAI/tree/main](https://github.com/varshitnarayan/ReviewPulseAI/tree/main)
 
 ---
 
